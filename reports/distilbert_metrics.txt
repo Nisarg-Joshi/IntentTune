@@ -1,0 +1,8 @@
+Evaluation metrics (BANKING77 test split)
+eval_loss: 0.840333878993988
+eval_accuracy: 0.8509740259740259
+eval_macro_f1: 0.8419747679501436
+eval_runtime: 3.3712
+eval_samples_per_second: 913.623
+eval_steps_per_second: 57.25
+epoch: 3.0
