@@ -27,6 +27,13 @@ DistilBERT training configuration:
 
 In this experiment, the TF-IDF + Logistic Regression baseline outperformed DistilBERT on both accuracy and macro F1. These results describe this evaluation run.
 
+## Example Prediction
+
+- **Model:** TF-IDF + Logistic Regression
+- **Customer message:** "My card PIN has been blocked after I entered the wrong PIN three times."
+- **Predicted intent:** `pin_blocked`
+- **Prediction confidence:** 76.3%
+
 ## Setup and run the application
 
 From the project root in Windows PowerShell, create a virtual environment if needed and install the dependencies:
