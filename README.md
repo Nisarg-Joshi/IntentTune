@@ -1,3 +1,5 @@
+Live demo: https://intenttune-xvbeq7xuap2knpvmofmcy5.streamlit.app/
+
 # IntentTune: Banking Support Intent Classifier
 
 IntentTune is a portfolio project for classifying customer banking support messages into fine-grained intent categories. It compares a TF-IDF and Logistic Regression baseline with a fine-tuned DistilBERT model and provides a Streamlit app for interactive predictions.
